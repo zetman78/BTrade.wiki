@@ -1,5 +1,3 @@
-# BTrade   HOA Deamon
-
 ## 프로젝트명 : JBASS_v1
 
 ## 역활 : 
