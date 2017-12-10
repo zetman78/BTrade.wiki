@@ -1,4 +1,3 @@
-이클립스(eclipse) 단축키
 
 ctrl + .(period) : warning, compile error 혹은 syncronize, compare시의 다른부분으로 이동하는 단축키
 
